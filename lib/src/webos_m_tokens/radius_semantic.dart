@@ -62,4 +62,5 @@ class RadiusSemantic {
   Radius get thumbnailXs => RadiusPrimitive.instance.radius18;
   Radius get toast => RadiusPrimitive.instance.radius20;
   Radius get tooltip => RadiusPrimitive.instance.radius18;
+  Radius get imageGrid => RadiusPrimitive.instance.radius999;
 }

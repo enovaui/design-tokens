@@ -56,7 +56,9 @@
                     "slider": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"},
                     "slider-handle": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/yellow-85"},
                     "status-bar-floating-orange": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/deep-orange-40"},
-                    "status-bar-floating-red": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/active-red-55"}
+                    "status-bar-floating-red": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/active-red-55"},
+                    "white": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/white"},
+                    "white-disabled": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/white"}
                 }
             },
             "surface": {
@@ -108,7 +110,8 @@
                 "selection-inactive-disabled": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/cool-gray-50"},
                 "selection-checkbox-active-disabled": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/cool-gray-50"},
                 "selection-checkbox-inactive": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/cool-gray-20"},
-                "selection-checkbox-inactive-disabled": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/cool-gray-20"}
+                "selection-checkbox-inactive-disabled": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/cool-gray-20"},
+                "image-grid": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"}
             },
             "stroke": {
                 "default-error": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/deep-orange-60"},
@@ -134,14 +137,14 @@
             "effect": {
                 "default-drop-shadow": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"},
                 "default-inner-shadow": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/white"},
-                "black": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"},
                 "badge-inner-shadow": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"},
                 "home-grid-drop-shadow-dark": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"},
                 "home-grid-drop-shadow-light": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/white"},
                 "page-indicator-drop-shadow-dark": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"},
                 "page-indicator-drop-shadow-light": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/white"},
                 "status-bar-drop-shadow-dark": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"},
-                "status-bar-drop-shadow-light": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/white"}
+                "status-bar-drop-shadow-light": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/white"},
+                "dropdown-menu-drop-shadow": {"$ref": "core-tokens/json/color-primitive.json#/primitive/color/black"}
             }
         }
     }

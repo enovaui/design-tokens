@@ -109,4 +109,6 @@ class Surface extends SurfaceBase {
   Color get selectionCheckboxInactive => ColorPrimitive.instance.coolGray20;
   @override
   Color get selectionCheckboxInactiveDisabled => ColorPrimitive.instance.coolGray20;
+  @override
+  Color get imageGrid => ColorPrimitive.instance.black;
 }

@@ -16,8 +16,6 @@ class Effect extends EffectBase {
   @override
   Color get defaultInnerShadow => ColorPrimitive.instance.white;
   @override
-  Color get black => ColorPrimitive.instance.black;
-  @override
   Color get badgeInnerShadow => ColorPrimitive.instance.black;
   @override
   Color get homeGridDropShadowDark => ColorPrimitive.instance.black;
@@ -31,4 +29,6 @@ class Effect extends EffectBase {
   Color get statusBarDropShadowDark => ColorPrimitive.instance.black;
   @override
   Color get statusBarDropShadowLight => ColorPrimitive.instance.white;
+  @override
+  Color get dropdownMenuDropShadow => ColorPrimitive.instance.black;
 }
