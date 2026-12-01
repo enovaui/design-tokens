@@ -80,6 +80,8 @@ class Surface extends SurfaceBase {
   @override
   Color get iconGridTintSelected => ColorPrimitive.instance.yellow85;
   @override
+  Color get imageGrid => ColorPrimitive.instance.black;
+  @override
   Color get listSelected => ColorPrimitive.instance.coolGray85;
   @override
   Color get menuSelected => ColorPrimitive.instance.coolGray85;
@@ -109,6 +111,4 @@ class Surface extends SurfaceBase {
   Color get selectionCheckboxInactive => ColorPrimitive.instance.coolGray20;
   @override
   Color get selectionCheckboxInactiveDisabled => ColorPrimitive.instance.coolGray20;
-  @override
-  Color get imageGrid => ColorPrimitive.instance.black;
 }

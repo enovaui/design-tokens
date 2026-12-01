@@ -21,6 +21,8 @@ abstract class OnSurfaceBase {
   Color get accentLight;
   Color get accentLightDisabled;
   Color get black;
+  Color get white;
+  Color get whiteDisabled;
   Color get accessBarHandleDark;
   Color get accessBarHandleLight;
   Color get buttonPrimary;

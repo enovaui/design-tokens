@@ -12,6 +12,7 @@ abstract class EffectBase {
   Color get defaultInnerShadow;
   Color get black;
   Color get badgeInnerShadow;
+  Color get dropdownMenuDropShadow;
   Color get homeGridDropShadowDark;
   Color get homeGridDropShadowLight;
   Color get pageIndicatorDropShadowDark;

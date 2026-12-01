@@ -65,6 +65,7 @@ Semantic Color Tokens
 	--semantic-color-surface-home-grid-indicator-dark: var(--primitive-color-black);
 	--semantic-color-surface-home-grid-indicator-light: var(--primitive-color-white);
 	--semantic-color-surface-icon-grid-tint-selected: var(--primitive-color-mid-blue-60);
+	--semantic-color-surface-image-grid: var(--primitive-color-black);
 	--semantic-color-surface-list-selected: var(--primitive-color-cool-gray-85);
 	--semantic-color-surface-menu-selected: var(--primitive-color-cool-gray-85);
 	--semantic-color-surface-navigation-pressed: var(--primitive-color-cool-gray-85);
@@ -80,7 +81,6 @@ Semantic Color Tokens
 	--semantic-color-surface-selection-checkbox-active-disabled: var(--primitive-color-cool-gray-50);
 	--semantic-color-surface-selection-checkbox-inactive: var(--primitive-color-cool-gray-20);
 	--semantic-color-surface-selection-checkbox-inactive-disabled: var(--primitive-color-cool-gray-20);
-	--semantic-color-surface-image-grid: var(--primitive-color-black);
 
 	/* On Surface */
 	--semantic-color-on-surface-default-error: var(--primitive-color-deep-orange-60);
@@ -96,6 +96,8 @@ Semantic Color Tokens
 	--semantic-color-on-surface-accent-light: var(--primitive-color-mid-blue-70);
 	--semantic-color-on-surface-accent-light-disabled: var(--primitive-color-mid-blue-70);
 	--semantic-color-on-surface-black: var(--primitive-color-black);
+	--semantic-color-on-surface-white: var(--primitive-color-white);
+	--semantic-color-on-surface-white-disabled: var(--primitive-color-white);
 	--semantic-color-on-surface-access-bar-handle-dark: var(--primitive-color-black);
 	--semantic-color-on-surface-access-bar-handle-light: var(--primitive-color-white);
 	--semantic-color-on-surface-button-primary: var(--primitive-color-white);
@@ -118,8 +120,6 @@ Semantic Color Tokens
 	--semantic-color-on-surface-slider-handle: var(--primitive-color-mid-blue-60);
 	--semantic-color-on-surface-status-bar-floating-orange: var(--primitive-color-deep-orange-40);
 	--semantic-color-on-surface-status-bar-floating-red: var(--primitive-color-active-red-55);
-	--semantic-color-on-surface-white: var(--primitive-color-white);
-	--semantic-color-on-surface-white-disabled: var(--primitive-color-white);
 
 	/* Stroke */
 	--semantic-color-stroke-default-error: var(--primitive-color-deep-orange-60);
@@ -146,11 +146,11 @@ Semantic Color Tokens
 	--semantic-color-effect-default-drop-shadow: var(--primitive-color-black);
 	--semantic-color-effect-default-inner-shadow: var(--primitive-color-white);
 	--semantic-color-effect-badge-inner-shadow: var(--primitive-color-black);
+	--semantic-color-effect-dropdown-menu-drop-shadow: var(--primitive-color-black);
 	--semantic-color-effect-home-grid-drop-shadow-dark: var(--primitive-color-black);
 	--semantic-color-effect-home-grid-drop-shadow-light: var(--primitive-color-white);
 	--semantic-color-effect-page-indicator-drop-shadow-dark: var(--primitive-color-black);
 	--semantic-color-effect-page-indicator-drop-shadow-light: var(--primitive-color-white);
 	--semantic-color-effect-status-bar-drop-shadow-dark: var(--primitive-color-black);
 	--semantic-color-effect-status-bar-drop-shadow-light: var(--primitive-color-white);
-	--semantic-color-effect-dropdown-menu-drop-shadow: var(--primitive-color-black);
 }

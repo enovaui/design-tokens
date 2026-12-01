@@ -42,6 +42,7 @@ abstract class SurfaceBase {
   Color get homeGridIndicatorDark;
   Color get homeGridIndicatorLight;
   Color get iconGridTintSelected;
+  Color get imageGrid;
   Color get listSelected;
   Color get menuSelected;
   Color get navigationPressed;

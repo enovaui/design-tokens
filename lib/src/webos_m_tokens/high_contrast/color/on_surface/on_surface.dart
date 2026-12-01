@@ -38,6 +38,10 @@ class OnSurface extends OnSurfaceBase {
   @override
   Color get black => ColorPrimitive.instance.black;
   @override
+  Color get white => ColorPrimitive.instance.white;
+  @override
+  Color get whiteDisabled => ColorPrimitive.instance.white;
+  @override
   Color get accessBarHandleDark => ColorPrimitive.instance.black;
   @override
   Color get accessBarHandleLight => ColorPrimitive.instance.white;
@@ -81,8 +85,4 @@ class OnSurface extends OnSurfaceBase {
   Color get statusBarFloatingOrange => ColorPrimitive.instance.deepOrange40;
   @override
   Color get statusBarFloatingRed => ColorPrimitive.instance.activeRed55;
-  @override
-  Color get white => ColorPrimitive.instance.white;
-  @override
-  Color get whiteDisabled => ColorPrimitive.instance.white;
 }
