@@ -62,8 +62,7 @@ Use one of these methods:
 git submodule add https://github.com/enovaui/design-tokens.git third_party/design-tokens
 
 # Option 2: Direct download and copy JSON files to your project
-# Copy packages/core-tokens/json/* and the platform package you use, such as:
-# packages/webos-tokens/json/* or packages/webos-m-tokens/json/*
+# Copy packages/core-tokens/json/* and packages/webos-tokens/json/* to your source tree
 ```
 
 **Example - Loading Primitive Tokens:**
@@ -110,11 +109,6 @@ CSS tokens are provided as CSS custom properties (variables) for web-based proje
 For webOS web applications:
 ```bash
 npm install @enovaui/core-tokens @enovaui/webos-tokens
-```
-
-For other webOS applications:
-```bash
-npm install @enovaui/core-tokens @enovaui/webos-m-tokens
 ```
 
 For general web applications:
