@@ -2,6 +2,10 @@
 
 The following is a curated list of changes in the web tokens module, newest changes on the top.
 
+## [3.10.0] - 2026-12-02
+
+- No significant changes
+
 ## [3.9.0] - 2026-11-06
 
 - No significant changes

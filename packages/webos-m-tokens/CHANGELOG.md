@@ -2,7 +2,7 @@
 
 The following is a curated list of changes in the webos tokens module, newest changes on the top.
 
-## [unreleased]
+## [3.10.0] - 2026-12-02
 
 ### Changed
 
