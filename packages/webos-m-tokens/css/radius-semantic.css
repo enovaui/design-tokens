@@ -28,6 +28,7 @@ Semantic Radius Tokens
 	--semantic-radius-floating-window: var(--primitive-radius-12);
 	--semantic-radius-handle: var(--primitive-radius-999);
 	--semantic-radius-icon-grid: var(--primitive-radius-999);
+	--semantic-radius-image-grid: var(--primitive-radius-999);
 	--semantic-radius-list-l: var(--primitive-radius-48);
 	--semantic-radius-list-s: var(--primitive-radius-36);
 	--semantic-radius-menu-l: var(--primitive-radius-48);
@@ -64,5 +65,4 @@ Semantic Radius Tokens
 	--semantic-radius-thumbnail-xs: var(--primitive-radius-18);
 	--semantic-radius-toast: var(--primitive-radius-20);
 	--semantic-radius-tooltip: var(--primitive-radius-18);
-	--semantic-radius-image-grid: var(--primitive-radius-999);
 }

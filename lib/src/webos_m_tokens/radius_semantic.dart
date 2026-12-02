@@ -26,6 +26,7 @@ class RadiusSemantic {
   Radius get floatingWindow => RadiusPrimitive.instance.radius12;
   Radius get handle => RadiusPrimitive.instance.radius999;
   Radius get iconGrid => RadiusPrimitive.instance.radius999;
+  Radius get imageGrid => RadiusPrimitive.instance.radius999;
   Radius get listL => RadiusPrimitive.instance.radius48;
   Radius get listS => RadiusPrimitive.instance.radius36;
   Radius get menuL => RadiusPrimitive.instance.radius48;
@@ -62,5 +63,4 @@ class RadiusSemantic {
   Radius get thumbnailXs => RadiusPrimitive.instance.radius18;
   Radius get toast => RadiusPrimitive.instance.radius20;
   Radius get tooltip => RadiusPrimitive.instance.radius18;
-  Radius get imageGrid => RadiusPrimitive.instance.radius999;
 }
