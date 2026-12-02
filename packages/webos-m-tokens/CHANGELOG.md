@@ -2,6 +2,20 @@
 
 The following is a curated list of changes in the webos tokens module, newest changes on the top.
 
+## [unreleased]
+
+### Changed
+
+- `semantic-color-effect-black` to `semantic-color-effect-dropdown-menu-drop-shadow`
+
+### Added
+
+- `color-semantic-light` tokens
+- `semantic-color-on-surface-white`
+- `semantic-color-on-surface-white-disabled`
+- `semantic-color-surface-image-grid`
+- `semantic-radius-image-grid`
+
 ## [3.9.0] - 2026-11-06
 
 ### Removed
