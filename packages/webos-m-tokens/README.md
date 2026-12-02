@@ -40,7 +40,9 @@ To incorporate these design tokens into your project, follow these simple steps:
 
 ### Token Categories
 
-* `color-semantic-dark`: Dark theme color tokens optimized for displays, featuring dark backgrounds with white text and cool gray accents
+* `color-semantic-dark`: Dark theme color tokens
+* `color-semantic-light`: Light theme color tokens
+* `color-semantic-high-contrast`: High-contrast color tokens
 * `radius-semantic`: Border radius tokens for consistent component shapes
 * `effect-semantic`: Effect tokens for shadows and overlays
 

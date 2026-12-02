@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Color;
 
 abstract class OnSurfaceBase {
   const OnSurfaceBase();
@@ -21,6 +21,8 @@ abstract class OnSurfaceBase {
   Color get accentLight;
   Color get accentLightDisabled;
   Color get black;
+  Color get white;
+  Color get whiteDisabled;
   Color get accessBarHandleDark;
   Color get accessBarHandleLight;
   Color get buttonPrimary;

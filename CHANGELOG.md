@@ -2,6 +2,38 @@
 
 The following is a curated list of changes in the design tokens module, newest changes on the top.
 
+## [3.10.0] - 2026-12-02
+
+### core-tokens
+
+- No significant changes
+
+### mobile-tokens
+
+- No significant changes
+
+### web-tokens
+
+- No significant changes
+
+### webos-tokens
+
+- No significant changes
+
+### webos-m-tokens
+
+#### Changed
+
+- `semantic-color-effect-black` to `semantic-color-effect-dropdown-menu-drop-shadow`
+
+#### Added
+
+- `color-semantic-light` tokens
+- `semantic-color-on-surface-white`
+- `semantic-color-on-surface-white-disabled`
+- `semantic-color-surface-image-grid`
+- `semantic-radius-image-grid`
+
 ## [3.9.0] - 2026-11-06
 
 ### core-tokens

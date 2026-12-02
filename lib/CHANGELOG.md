@@ -2,6 +2,20 @@
 
 The following is a curated list of changes in the flutter tokens module, newest changes on the top.
 
+## [3.10.0] - 2026-12-02
+
+### Changed
+
+- `semantic_color_effect_black` to `semantic_color_effect_dropdown_menu_drop_shadow`
+
+### Added
+
+- `color_semantic_light` tokens
+- `semantic_color_on_surface_white`
+- `semantic_color_on_surface_white_disabled`
+- `semantic_color_surface_image_grid`
+- `semantic_radius_image_grid`
+
 ## [3.9.0] - 2026-11-06
 
 ### Removed

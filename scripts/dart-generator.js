@@ -92,7 +92,7 @@ class DartGenerator {
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Color;
 
 class ColorPrimitive {
   ColorPrimitive._();
@@ -143,7 +143,7 @@ class ColorPrimitive {
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Radius;
 
 class RadiusPrimitive {
   RadiusPrimitive._();
@@ -203,7 +203,7 @@ class RadiusPrimitive {
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Radius;
 
 import '../core_tokens/radius_primitive.dart';
 
@@ -254,8 +254,6 @@ class RadiusSemantic {
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
-
 class SpacingPrimitive {
   SpacingPrimitive._();
 
@@ -302,7 +300,7 @@ class SpacingPrimitive {
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show FontWeight;
 
 class FontSizePrimitive {
   FontSizePrimitive._();
@@ -403,8 +401,6 @@ class FontFamilyPrimitive {
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
-
 class EffectPrimitive {
   EffectPrimitive._();
 
@@ -456,8 +452,6 @@ class EffectPrimitive {
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
-
 import '../core_tokens/effect_primitive.dart';
 
 class ${className}EffectSemantic {
@@ -503,8 +497,6 @@ class ${className}EffectSemantic {
  * SPDX-FileCopyrightText: Copyright 2026 LG Electronics Inc.
  * SPDX-License-Identifier: Apache-2.0
  */
-
-import 'package:flutter/material.dart';
 
 class OpacityPrimitive {
   OpacityPrimitive._();
@@ -646,7 +638,7 @@ class OpacityPrimitive {
 `;
 		// Only import Color if there are direct properties that use Color type
 		if (directProps.length > 0) {
-			dartContent += `import 'package:flutter/material.dart' show Color;\n\n`;
+			dartContent += `import 'dart:ui' show Color;\n\n`;
 		}
 		// Only import color_primitive if there are direct properties that reference it
 		if (directProps.length > 0) {
@@ -707,7 +699,7 @@ class OpacityPrimitive {
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart' show Color;
+import 'dart:ui' show Color;
 
 import '../../../../../core_tokens/color_primitive.dart';
 import '../../../../base/color/${formattedParentCategory}/${subCategory}/${subCategory}_base.dart';
