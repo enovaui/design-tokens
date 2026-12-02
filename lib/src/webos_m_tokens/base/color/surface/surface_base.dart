@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Color;
 
 abstract class SurfaceBase {
   const SurfaceBase();
@@ -42,6 +42,7 @@ abstract class SurfaceBase {
   Color get homeGridIndicatorDark;
   Color get homeGridIndicatorLight;
   Color get iconGridTintSelected;
+  Color get imageGrid;
   Color get listSelected;
   Color get menuSelected;
   Color get navigationPressed;

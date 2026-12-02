@@ -3,8 +3,6 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
-
 import '../core_tokens/effect_primitive.dart';
 
 class DefaultEffectSemantic {

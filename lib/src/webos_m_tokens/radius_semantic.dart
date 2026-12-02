@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Radius;
 
 import '../core_tokens/radius_primitive.dart';
 
@@ -26,6 +26,7 @@ class RadiusSemantic {
   Radius get floatingWindow => RadiusPrimitive.instance.radius12;
   Radius get handle => RadiusPrimitive.instance.radius999;
   Radius get iconGrid => RadiusPrimitive.instance.radius999;
+  Radius get imageGrid => RadiusPrimitive.instance.radius999;
   Radius get listL => RadiusPrimitive.instance.radius48;
   Radius get listS => RadiusPrimitive.instance.radius36;
   Radius get menuL => RadiusPrimitive.instance.radius48;

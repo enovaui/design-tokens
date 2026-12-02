@@ -3,15 +3,15 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Color;
 
 abstract class EffectBase {
   const EffectBase();
 
   Color get defaultDropShadow;
   Color get defaultInnerShadow;
-  Color get black;
   Color get badgeInnerShadow;
+  Color get dropdownMenuDropShadow;
   Color get homeGridDropShadowDark;
   Color get homeGridDropShadowLight;
   Color get pageIndicatorDropShadowDark;
