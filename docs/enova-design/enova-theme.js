@@ -18,7 +18,7 @@
  * a flash of the wrong mode. Or import it:
  *
  *   import {initTheme, setTheme, getTheme} from './enova-theme.js';
- *   initTheme({base: 'https://unpkg.com/@enovaui/web-tokens@3.9.0/css/'});
+ *   initTheme({base: 'https://unpkg.com/@enovaui/web-tokens@3.10.0/css/'});
  *   setTheme('dark');   // 'light' | 'dark' | 'system'
  */
 
@@ -209,7 +209,7 @@ function apply() {
 /**
  * @param {object} opts
  * @param {string} opts.base   URL prefix for the web-tokens css directory,
- *                             e.g. 'https://unpkg.com/@enovaui/web-tokens@3.9.0/css/'
+ *                             e.g. 'https://unpkg.com/@enovaui/web-tokens@3.10.0/css/'
  *                             or '/vendor/enova/web-tokens/css/'. Must end in '/'.
  * @param {(mode: string, preference: string) => void} [opts.onChange]
  */
@@ -259,7 +259,7 @@ export function toggleTheme() {
  *
  * <script>
  * (function () {
- *   var BASE = 'https://unpkg.com/@enovaui/web-tokens@3.9.0/css/';
+ *   var BASE = 'https://unpkg.com/@enovaui/web-tokens@3.10.0/css/';
  *   var FILES = {light: 'color-semantic-lg-brand.css', dark: 'color-semantic-mono-black.css'};
  *   var pref = null;
  *   try { pref = localStorage.getItem('enova-theme'); } catch (e) {}

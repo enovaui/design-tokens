@@ -18,7 +18,7 @@ up: vendoring the CSS when a network policy blocks the CDN ([§3-C](#c-vendoring
 and the LG Smart UI brand face, which is not on a public CDN and falls back to the
 next font in the stack.
 
-Written against **@enovaui/core-tokens 3.9.0** and **@enovaui/web-tokens 3.9.0**.
+Written against **@enovaui/core-tokens 3.10.0** and **@enovaui/web-tokens 3.10.0**.
 
 Setup manual for app developers: [README.md](./README.md).
 
@@ -344,13 +344,13 @@ For a static page with no build tooling, fetch the files with `<link>`. Bare
 specifiers do not work in the browser, so use CDN URLs.
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/color-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/typography-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/spacing-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/radius-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/opacity-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/web-tokens@3.9.0/css/typography-semantic.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/web-tokens@3.9.0/css/radius-semantic.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/color-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/typography-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/spacing-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/radius-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/opacity-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/web-tokens@3.10.0/css/typography-semantic.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/web-tokens@3.10.0/css/radius-semantic.css">
 <!-- the inline script below injects the color-semantic-*.css link -->
 <script>/* paste the no-build IIFE from the bottom of enova-theme.js */</script>
 <link rel="stylesheet" href="enova-app-tokens.css">
@@ -397,7 +397,7 @@ card. If you edit the `<head>`, come back and check this line is still there.
 > instead and requests a path that does not exist:
 >
 > ```
-> https://unpkg.com/@enovaui/web-tokens@3.9.0/css/@enovaui/core-tokens/css/color-primitive.css
+> https://unpkg.com/@enovaui/web-tokens@3.10.0/css/@enovaui/core-tokens/css/color-primitive.css
 > ```
 >
 > unpkg answers with an HTML 404 page, and Chrome blocks that as an opaque
@@ -653,7 +653,7 @@ If they diverge you get a page where only the charts are dark.
 ```js
 import {initTheme, setTheme, toggleTheme} from './enova-theme.js';
 
-initTheme({base: 'https://unpkg.com/@enovaui/web-tokens@3.9.0/css/'});
+initTheme({base: 'https://unpkg.com/@enovaui/web-tokens@3.10.0/css/'});
 
 setTheme('dark');     // 'light' | 'dark' | 'system'
 toggleTheme();
@@ -1076,7 +1076,7 @@ set had nowhere else to go. Now it does.
 
 ### 8.11 `surface-selection-active` is the brand red, and is not a status
 
-In lg-brand at 3.9.0 it resolves to **`#ea1917`, the same value as
+In lg-brand at 3.10.0 it resolves to **`#ea1917`, the same value as
 `surface-button-primary`.** The name suggests a neutral active state; it is the
 accent.
 
@@ -1196,7 +1196,7 @@ Copy this as one block:
 TOKENS="${TMPDIR:-/tmp}/enova-tokens"
 mkdir -p "$TOKENS" && (cd "$TOKENS" \
   && npm init -y >/dev/null \
-  && npm i --no-save @enovaui/core-tokens@3.9.0 @enovaui/web-tokens@3.9.0 >/dev/null)
+  && npm i --no-save @enovaui/core-tokens@3.10.0 @enovaui/web-tokens@3.10.0 >/dev/null)
 
 # then, from your project root, for every run
 node docs/enova-design/validate-tokens.mjs ./src --tokens "$TOKENS/node_modules/@enovaui"

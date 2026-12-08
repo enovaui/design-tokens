@@ -126,7 +126,7 @@ anything; that one is yours to judge.
 
 ## Version
 
-Written against `@enovaui/core-tokens` and `@enovaui/web-tokens` **3.9.0**.
+Written against `@enovaui/core-tokens` and `@enovaui/web-tokens` **3.10.0**.
 **Pin the version** when loading from a CDN, and revisit the pin, since one early
 adopter is still on a pre-1.0 release.
 

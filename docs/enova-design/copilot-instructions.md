@@ -222,7 +222,7 @@ token packages once, pinned to the versions the page pins:
 TOKENS="${TMPDIR:-/tmp}/enova-tokens"
 mkdir -p "$TOKENS" && (cd "$TOKENS" \
   && npm init -y >/dev/null \
-  && npm i --no-save @enovaui/core-tokens@3.9.0 @enovaui/web-tokens@3.9.0 >/dev/null)
+  && npm i --no-save @enovaui/core-tokens@3.10.0 @enovaui/web-tokens@3.10.0 >/dev/null)
 
 node <docs/enova-design>/validate-tokens.mjs <src> --tokens "$TOKENS/node_modules/@enovaui"
 ```

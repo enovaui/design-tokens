@@ -14,19 +14,19 @@
 <title>Enova Starter: dashboard</title>
 
 <!-- 1) Primitives plus the mode-independent semantics. Pinning the version is required. -->
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/color-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/typography-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/spacing-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/radius-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.9.0/css/opacity-primitive.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/web-tokens@3.9.0/css/typography-semantic.css">
-<link rel="stylesheet" href="https://unpkg.com/@enovaui/web-tokens@3.9.0/css/radius-semantic.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/color-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/typography-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/spacing-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/radius-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/core-tokens@3.10.0/css/opacity-primitive.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/web-tokens@3.10.0/css/typography-semantic.css">
+<link rel="stylesheet" href="https://unpkg.com/@enovaui/web-tokens@3.10.0/css/radius-semantic.css">
 
 <!-- 2) Per-mode colors. The script owns the <link> so exactly one is ever loaded.
         It runs synchronously in <head>, so the wrong mode never flashes. -->
 <script>
 (function () {
-	var TOKEN_BASE = 'https://unpkg.com/@enovaui/web-tokens@3.9.0/css/';
+	var TOKEN_BASE = 'https://unpkg.com/@enovaui/web-tokens@3.10.0/css/';
 	var FILES = {light: 'color-semantic-lg-brand.css', dark: 'color-semantic-mono-black.css'};
 	var pref = null;
 	try { pref = localStorage.getItem('enova-theme'); } catch (e) {}

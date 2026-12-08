@@ -462,7 +462,7 @@ produces errors that are not there.
 TOKENS="${TMPDIR:-/tmp}/enova-tokens"
 mkdir -p "$TOKENS" && (cd "$TOKENS" \
   && npm init -y >/dev/null \
-  && npm i --no-save @enovaui/core-tokens@3.9.0 @enovaui/web-tokens@3.9.0 >/dev/null)
+  && npm i --no-save @enovaui/core-tokens@3.10.0 @enovaui/web-tokens@3.10.0 >/dev/null)
 
 # every time after: from the project root
 node .../validate-tokens.mjs ./src --tokens "$TOKENS/node_modules/@enovaui"
@@ -492,7 +492,7 @@ color: var(--my-experiment, #123456);
 
 ## 6. Maintaining this folder
 
-Written against `@enovaui/core-tokens` and `@enovaui/web-tokens` **3.9.0**.
+Written against `@enovaui/core-tokens` and `@enovaui/web-tokens` **3.10.0**.
 
 **The guide checks itself in CI.** On every pull request that touches the token files or this
 folder, `.github/workflows/token-validation.yml` does four things:

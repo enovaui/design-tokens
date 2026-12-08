@@ -2,7 +2,7 @@
   SPDX-FileCopyrightText: Copyright 2026 LG Electronics Inc.
   SPDX-License-Identifier: Apache-2.0
 
-  GENERATED from @enovaui/web-tokens + @enovaui/core-tokens v3.9.0.
+  GENERATED from @enovaui/web-tokens + @enovaui/core-tokens v3.10.0.
   Regenerate rather than hand-editing; these values change with every Figma sync.
 -->
 
