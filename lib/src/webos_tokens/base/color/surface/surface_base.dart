@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Color;
 
 import 'overlay/overlay_base.dart';
 import 'popup/popup_base.dart';

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart' show Color;
+import 'dart:ui' show Color;
 
 import '../../../../../core_tokens/color_primitive.dart';
 import '../../../../base/color/stroke/overlay/overlay_base.dart';

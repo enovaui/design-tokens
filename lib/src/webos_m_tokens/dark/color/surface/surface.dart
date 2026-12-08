@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart' show Color;
+import 'dart:ui' show Color;
 
 import '../../../../core_tokens/color_primitive.dart';
 import '../../../base/color/surface/surface_base.dart';
@@ -79,6 +79,8 @@ class Surface extends SurfaceBase {
   Color get homeGridIndicatorLight => ColorPrimitive.instance.white;
   @override
   Color get iconGridTintSelected => ColorPrimitive.instance.midBlue60;
+  @override
+  Color get imageGrid => ColorPrimitive.instance.black;
   @override
   Color get listSelected => ColorPrimitive.instance.coolGray85;
   @override

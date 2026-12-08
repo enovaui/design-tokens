@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart';
+import 'dart:ui' show Radius;
 
 class RadiusPrimitive {
   RadiusPrimitive._();

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import 'package:flutter/material.dart' show Color;
+import 'dart:ui' show Color;
 
 import '../../../../core_tokens/color_primitive.dart';
 import '../../../base/color/effect/effect_base.dart';
@@ -16,9 +16,9 @@ class Effect extends EffectBase {
   @override
   Color get defaultInnerShadow => ColorPrimitive.instance.white;
   @override
-  Color get black => ColorPrimitive.instance.black;
-  @override
   Color get badgeInnerShadow => ColorPrimitive.instance.black;
+  @override
+  Color get dropdownMenuDropShadow => ColorPrimitive.instance.black;
   @override
   Color get homeGridDropShadowDark => ColorPrimitive.instance.black;
   @override

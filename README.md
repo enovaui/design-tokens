@@ -27,7 +27,7 @@ Our design tokens are organized in a three-level hierarchy:
    - Purpose: Provide context-aware design values
    - Example: `on-background-sub`
    - Reference primitive tokens to maintain consistency
-   - Located in platform-specific packages (e.g., `webos-tokens`, `web-tokens`, `mobile-tokens`)
+   - Located in platform-specific packages (e.g., `webos-tokens`, `webos-m-tokens`, `web-tokens`, `mobile-tokens`)
    - Acts as a bridge between primitive and component tokens
 
 3. **Primitive Tokens** (Bottom Layer)
@@ -42,6 +42,7 @@ This repository is structured as a monorepo, containing multiple packages:
 
 * **core-tokens**: Provides the foundational, primitive design tokens used across all Enovaui projects. These tokens define the raw values for colors, typography, spacing, and other visual attributes.
 * **webos-tokens**: Contains semantic design tokens specific to the webOS platform. These tokens map the primitive tokens to specific use cases within the platform's applications.
+* **webos-m-tokens**: Contains semantic design tokens for webOS M applications, including dark, light, and high-contrast colors, radius, and effects.
 * **web-tokens**: Contains semantic design tokens specific to web applications. These tokens provide consistent theming across web interfaces.
 * **mobile-tokens**: Contains semantic design tokens specific to mobile applications. These tokens are optimized for mobile displays.
 
