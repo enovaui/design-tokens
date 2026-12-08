@@ -73,7 +73,7 @@ There is no package to install for the guide. The token packages are installed o
 a CDN as usual, and this folder is copied next to your code.
 
 - **Copy from a release tag, not from `main`.** The repository is tagged at every token
-  release (`3.9.0`, for example). At a tag, every value the guide quotes has been checked by
+  release, and the tag is the version number. At a tag, every value the guide quotes has been checked by
   CI against the tokens in the same commit. Write the tag down next to your token pin, so both
   move together.
 - **Commit the folder and the instructions file to your repository.** Your AI tool reads them

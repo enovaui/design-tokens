@@ -125,7 +125,7 @@ const ALL_PACKAGES = ['core-tokens', 'web-tokens', 'mobile-tokens', 'webos-m-tok
 
 /* Which packages the project actually loads is detected from the source rather
  * than assumed, so a page that deliberately uses mobile-tokens is not flagged.
- * Matches @import "@enovaui/web-tokens/css/...", <link href=".../web-tokens@3.5.0/css/...">
+ * Matches @import "@enovaui/web-tokens/css/...", <link href=".../web-tokens@X.Y.Z/css/...">
  * and vendored paths like /vendor/enova/web-tokens/css/. The leading separator
  * keeps prose mentions of a package name from counting. */
 const LOADED_RE = /[/'"`](core-tokens|web-tokens|mobile-tokens|webos-m-tokens|webos-tokens)(?:@[^/'"`]*)?\/css\//g;

@@ -41,13 +41,13 @@ const FILES = [
 const V = '\\d+\\.\\d+\\.\\d+';
 /* Each pinned form, and which package's version it takes. */
 const PINS = [
-	// CDN and npm pins: @enovaui/web-tokens@3.9.0
+	// CDN and npm pins: @enovaui/web-tokens@X.Y.Z
 	{re: new RegExp(`(@enovaui/(core|web)-tokens@)(${V})`, 'g'), pkg: (m) => m[2]},
-	// design.md: **@enovaui/web-tokens 3.9.0**
+	// design.md: **@enovaui/web-tokens X.Y.Z**
 	{re: new RegExp(`(\\*\\*@enovaui/(core|web)-tokens )(${V})(?=\\*\\*)`, 'g'), pkg: (m) => m[2]},
-	// README.md, SKILL.md: `@enovaui/web-tokens` **3.9.0**
+	// README.md, SKILL.md: `@enovaui/web-tokens` **X.Y.Z**
 	{re: new RegExp('(`@enovaui/(core|web)-tokens` \\*\\*)(' + V + ')(?=\\*\\*)', 'g'), pkg: (m) => m[2]},
-	// design.md 8.11: In lg-brand at 3.9.0 it resolves
+	// design.md 8.11: In lg-brand at X.Y.Z it resolves
 	{re: new RegExp(`(In lg-brand at )(${V})(?= it resolves)`, 'g'), pkg: () => 'web'}
 ];
 
