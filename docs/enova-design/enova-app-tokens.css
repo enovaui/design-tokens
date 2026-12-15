@@ -72,14 +72,14 @@
 	 * is wrong on a phone and the ramp had no responsive story at all. The ends
 	 * are tokens; only the interpolation is geometry. Do not use it for a
 	 * dashboard title, which is title-xl. */
-	--app-text-hero-size: clamp(var(--primitive-font-size-32), 5vw, var(--primitive-font-size-56));
-	--app-text-hero-weight: var(--semantic-font-weight-700);
-	--app-text-hero-leading: 1.15;
+	--app-text-hero-font-size: clamp(var(--primitive-font-size-32), 5vw, var(--primitive-font-size-56));
+	--app-text-hero-font-weight: var(--semantic-font-weight-700);
+	--app-text-hero-line-height: 1.15;
 
 	/* display: a KPI figure. Not a page headline, see hero above. */
-	--app-text-display-size: var(--primitive-font-size-36);
-	--app-text-display-weight: var(--semantic-font-weight-700);
-	--app-text-display-leading: 1.2;
+	--app-text-display-font-size: var(--primitive-font-size-36);
+	--app-text-display-font-weight: var(--semantic-font-weight-700);
+	--app-text-display-line-height: 1.2;
 
 	/* title-xl: the one title at the top of an app or dashboard page.
 	 *
@@ -88,49 +88,49 @@
 	 * adopted page dropped its title from the browser default 32/700 to 24/600 and
 	 * it stopped reading as the title of anything. 32/700 is the size that was
 	 * already there and works, so the ramp now has it. */
-	--app-text-title-xl-size: var(--primitive-font-size-32);
-	--app-text-title-xl-weight: var(--semantic-font-weight-700);
-	--app-text-title-xl-leading: 1.25;
+	--app-text-title-xl-font-size: var(--primitive-font-size-32);
+	--app-text-title-xl-font-weight: var(--semantic-font-weight-700);
+	--app-text-title-xl-line-height: 1.25;
 
 	/* title-lg: a section heading inside the page. Not the page title, see above. */
-	--app-text-title-lg-size: var(--primitive-font-size-24);
-	--app-text-title-lg-weight: var(--semantic-font-weight-600);
-	--app-text-title-lg-leading: 1.3;
+	--app-text-title-lg-font-size: var(--primitive-font-size-24);
+	--app-text-title-lg-font-weight: var(--semantic-font-weight-600);
+	--app-text-title-lg-line-height: 1.3;
 
 	/* title-md: section heading */
-	--app-text-title-md-size: var(--primitive-font-size-20);
-	--app-text-title-md-weight: var(--semantic-font-weight-600);
-	--app-text-title-md-leading: 1.35;
+	--app-text-title-md-font-size: var(--primitive-font-size-20);
+	--app-text-title-md-font-weight: var(--semantic-font-weight-600);
+	--app-text-title-md-line-height: 1.35;
 
 	/* title-sm: card heading, table header */
-	--app-text-title-sm-size: var(--primitive-font-size-16);
-	--app-text-title-sm-weight: var(--semantic-font-weight-600);
-	--app-text-title-sm-leading: 1.4;
+	--app-text-title-sm-font-size: var(--primitive-font-size-16);
+	--app-text-title-sm-font-weight: var(--semantic-font-weight-600);
+	--app-text-title-sm-line-height: 1.4;
 
 	/* body: default running text */
-	--app-text-body-size: var(--primitive-font-size-16);
-	--app-text-body-weight: var(--semantic-font-weight-400);
-	--app-text-body-leading: 1.6;
+	--app-text-body-font-size: var(--primitive-font-size-16);
+	--app-text-body-font-weight: var(--semantic-font-weight-400);
+	--app-text-body-line-height: 1.6;
 
 	/* body-lg: running text on a landing page, one step up from body */
-	--app-text-body-lg-size: var(--primitive-font-size-18);
-	--app-text-body-lg-weight: var(--semantic-font-weight-400);
-	--app-text-body-lg-leading: 1.6;
+	--app-text-body-lg-font-size: var(--primitive-font-size-18);
+	--app-text-body-lg-font-weight: var(--semantic-font-weight-400);
+	--app-text-body-lg-line-height: 1.6;
 
 	/* body-sm: dense text such as table cells and dashboard rows */
-	--app-text-body-sm-size: var(--primitive-font-size-14);
-	--app-text-body-sm-weight: var(--semantic-font-weight-400);
-	--app-text-body-sm-leading: 1.55;
+	--app-text-body-sm-font-size: var(--primitive-font-size-14);
+	--app-text-body-sm-font-weight: var(--semantic-font-weight-400);
+	--app-text-body-sm-line-height: 1.55;
 
 	/* caption: labels, axis ticks, helper text */
-	--app-text-caption-size: var(--primitive-font-size-12);
-	--app-text-caption-weight: var(--semantic-font-weight-400);
-	--app-text-caption-leading: 1.45;
+	--app-text-caption-font-size: var(--primitive-font-size-12);
+	--app-text-caption-font-weight: var(--semantic-font-weight-400);
+	--app-text-caption-line-height: 1.45;
 
 	/* code */
-	--app-text-code-size: var(--primitive-font-size-14);
-	--app-text-code-weight: var(--semantic-font-weight-400);
-	--app-text-code-leading: 1.5;
+	--app-text-code-font-size: var(--primitive-font-size-14);
+	--app-text-code-font-weight: var(--semantic-font-weight-400);
+	--app-text-code-line-height: 1.5;
 
 	/* -------------------------------------------------------------- spacing */
 	/* The 8 steps the Enova UI Kit leans on, smallest first. */
@@ -348,7 +348,7 @@
 	--app-card-outlined-border-color: var(--semantic-color-stroke-main-supporting);
 	--app-card-interactive-border-hover-color: transparent;
 	--app-btn-primary-border-color: transparent;
-	--app-btn-primary-weight: var(--semantic-font-weight-600);
+	--app-btn-primary-font-weight: var(--semantic-font-weight-600);
 	--app-btn-primary-container-hover-color: color-mix(in srgb, var(--semantic-color-surface-button-primary) 88%, var(--semantic-color-scrim-default));
 
 	/* The components whose CSS lives in reference-patterns.md. The recipe is
@@ -373,14 +373,14 @@
 
 	/* Non-color component tokens. The same rule applies on every axis: a
 	 * recipe reads layer 3, not layer 2. */
-	--app-badge-weight: var(--semantic-font-weight-600);
-	--app-btn-weight: var(--semantic-font-weight-600);
+	--app-badge-font-weight: var(--semantic-font-weight-600);
+	--app-btn-font-weight: var(--semantic-font-weight-600);
 	--app-dialog-radius: var(--semantic-radius-dialog-popup-l);
 	--app-field-checkbox-radius: var(--semantic-radius-checkbox, var(--primitive-radius-4));
 	--app-field-input-radius: var(--semantic-radius-text-field);
-	--app-field-label-weight: var(--semantic-font-weight-500);
-	--app-header-link-current-weight: var(--semantic-font-weight-600);
-	--app-table-head-weight: var(--semantic-font-weight-600);
+	--app-field-label-font-weight: var(--semantic-font-weight-500);
+	--app-header-link-current-font-weight: var(--semantic-font-weight-600);
+	--app-table-head-font-weight: var(--semantic-font-weight-600);
 	--app-toast-radius: var(--semantic-radius-toast);
 	--app-btn-label-disabled-color: var(--semantic-color-on-surface-button-label-disabled);
 	--app-btn-primary-container-color: var(--semantic-color-surface-button-primary);
@@ -494,7 +494,7 @@
 		 * layer 3 rides the semantic switch and needs none of this. */
 		--app-card-interactive-border-hover-color: var(--semantic-color-stroke-main-supporting);
 		--app-btn-primary-border-color: var(--semantic-color-stroke-button);
-		--app-btn-primary-weight: var(--semantic-font-weight-700);
+		--app-btn-primary-font-weight: var(--semantic-font-weight-700);
 		--app-btn-secondary-container-color: transparent;
 		--app-btn-tertiary-label-color: var(--semantic-color-on-surface-sub);
 		--app-toast-label-color: var(--semantic-color-on-surface-black);
@@ -580,7 +580,7 @@
 	 * layer 3 rides the semantic switch and needs none of this. */
 	--app-card-interactive-border-hover-color: var(--semantic-color-stroke-main-supporting);
 	--app-btn-primary-border-color: var(--semantic-color-stroke-button);
-	--app-btn-primary-weight: var(--semantic-font-weight-700);
+	--app-btn-primary-font-weight: var(--semantic-font-weight-700);
 	--app-btn-secondary-container-color: transparent;
 	--app-btn-tertiary-label-color: var(--semantic-color-on-surface-sub);
 	--app-toast-label-color: var(--semantic-color-on-surface-black);
@@ -639,9 +639,9 @@ html {
 body {
 	margin: 0;
 	font-family: var(--app-font-sans);
-	font-size: var(--app-text-body-size);
-	font-weight: var(--app-text-body-weight);
-	line-height: var(--app-text-body-leading);
+	font-size: var(--app-text-body-font-size);
+	font-weight: var(--app-text-body-font-weight);
+	line-height: var(--app-text-body-line-height);
 	background-color: var(--app-page-container-color);
 	color: var(--app-page-label-color);
 	-webkit-font-smoothing: antialiased;
@@ -662,17 +662,17 @@ body {
 	margin: 0;
 }
 
-.app-hero      { font-size: var(--app-text-hero-size);      font-weight: var(--app-text-hero-weight);      line-height: var(--app-text-hero-leading); }
-.app-display   { font-size: var(--app-text-display-size);   font-weight: var(--app-text-display-weight);   line-height: var(--app-text-display-leading); }
-.app-title-xl  { font-size: var(--app-text-title-xl-size);  font-weight: var(--app-text-title-xl-weight);  line-height: var(--app-text-title-xl-leading); }
-.app-title-lg  { font-size: var(--app-text-title-lg-size);  font-weight: var(--app-text-title-lg-weight);  line-height: var(--app-text-title-lg-leading); }
-.app-title-md  { font-size: var(--app-text-title-md-size);  font-weight: var(--app-text-title-md-weight);  line-height: var(--app-text-title-md-leading); }
-.app-title-sm  { font-size: var(--app-text-title-sm-size);  font-weight: var(--app-text-title-sm-weight);  line-height: var(--app-text-title-sm-leading); }
-.app-body      { font-size: var(--app-text-body-size);      font-weight: var(--app-text-body-weight);      line-height: var(--app-text-body-leading); }
-.app-body-lg   { font-size: var(--app-text-body-lg-size);   font-weight: var(--app-text-body-lg-weight);   line-height: var(--app-text-body-lg-leading); }
-.app-body-sm   { font-size: var(--app-text-body-sm-size);   font-weight: var(--app-text-body-sm-weight);   line-height: var(--app-text-body-sm-leading); }
-.app-caption   { font-size: var(--app-text-caption-size);   font-weight: var(--app-text-caption-weight);   line-height: var(--app-text-caption-leading); }
-.app-code      { font-size: var(--app-text-code-size);      font-weight: var(--app-text-code-weight);      line-height: var(--app-text-code-leading); font-family: var(--app-font-mono); }
+.app-hero      { font-size: var(--app-text-hero-font-size);      font-weight: var(--app-text-hero-font-weight);      line-height: var(--app-text-hero-line-height); }
+.app-display   { font-size: var(--app-text-display-font-size);   font-weight: var(--app-text-display-font-weight);   line-height: var(--app-text-display-line-height); }
+.app-title-xl  { font-size: var(--app-text-title-xl-font-size);  font-weight: var(--app-text-title-xl-font-weight);  line-height: var(--app-text-title-xl-line-height); }
+.app-title-lg  { font-size: var(--app-text-title-lg-font-size);  font-weight: var(--app-text-title-lg-font-weight);  line-height: var(--app-text-title-lg-line-height); }
+.app-title-md  { font-size: var(--app-text-title-md-font-size);  font-weight: var(--app-text-title-md-font-weight);  line-height: var(--app-text-title-md-line-height); }
+.app-title-sm  { font-size: var(--app-text-title-sm-font-size);  font-weight: var(--app-text-title-sm-font-weight);  line-height: var(--app-text-title-sm-line-height); }
+.app-body      { font-size: var(--app-text-body-font-size);      font-weight: var(--app-text-body-font-weight);      line-height: var(--app-text-body-line-height); }
+.app-body-lg   { font-size: var(--app-text-body-lg-font-size);   font-weight: var(--app-text-body-lg-font-weight);   line-height: var(--app-text-body-lg-line-height); }
+.app-body-sm   { font-size: var(--app-text-body-sm-font-size);   font-weight: var(--app-text-body-sm-font-weight);   line-height: var(--app-text-body-sm-line-height); }
+.app-caption   { font-size: var(--app-text-caption-font-size);   font-weight: var(--app-text-caption-font-weight);   line-height: var(--app-text-caption-line-height); }
+.app-code      { font-size: var(--app-text-code-font-size);      font-weight: var(--app-text-code-font-weight);      line-height: var(--app-text-code-line-height); font-family: var(--app-font-mono); }
 
 /* Ink roles: text color by rank, not by hue */
 .app-ink        { color: var(--app-ink-color); }
