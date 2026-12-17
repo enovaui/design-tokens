@@ -511,7 +511,7 @@ not on the ramp: replace them with `--app-space-*`, `--app-radius-*` and the
 `.app-*` type classes. The test is whether the value is a rung on a ladder or one
 component's decision. `--x-font-size-3xl` is a rung and goes. A 30px cap on one
 heading below one breakpoint is that heading's own value, and becomes
-`--x-hero-title-size`.
+`--x-hero-title-font-size`.
 
 **3. Then check roles, not just names.** With the layer sorted, each component
 token says which surface or ink it stands for, and a `surface-*` sitting behind a

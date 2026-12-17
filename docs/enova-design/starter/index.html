@@ -134,9 +134,10 @@
 	transition: background-color var(--app-duration-fast) var(--app-ease-standard),
 	            border-color var(--app-duration-fast) var(--app-ease-standard);
 }
-/* The three -border and -font-weight tokens are inert in light and carry the
-   hierarchy in dark, where all three button surfaces are the same gray. One
-   rule each: the mode lives in the token, not in a duplicated block. */
+/* The primary button's -border-color and -font-weight tokens are inert in
+   light and carry the hierarchy in dark, where all three button surfaces are
+   the same gray. One rule each: the mode lives in the token, not in a
+   duplicated block. */
 .app-btn--primary { background-color: var(--app-btn-primary-container-color); color: var(--app-btn-primary-label-color); border-color: var(--app-btn-primary-border-color); font-weight: var(--app-btn-primary-font-weight); }
 .app-btn--secondary { background-color: var(--app-btn-secondary-container-color); color: var(--app-btn-secondary-label-color); border-color: var(--app-btn-secondary-border-color); }
 .app-btn--tertiary { background-color: transparent; color: var(--app-btn-tertiary-label-color); }
