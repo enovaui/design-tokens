@@ -83,7 +83,7 @@ works in React, Vue, Svelte or plain HTML.
 .app-header__link {
 	color: var(--app-header-link-label-color);
 	text-decoration: none;
-	font-size: var(--app-text-body-sm-size);
+	font-size: var(--app-text-body-sm-font-size);
 	padding-block: var(--app-space-2);
 	border-bottom: 2px solid transparent;
 	transition: color var(--app-duration-fast) var(--app-ease-standard);
@@ -97,7 +97,7 @@ works in React, Vue, Svelte or plain HTML.
 .app-header__link[aria-current="page"] {
 	color: var(--app-header-link-current-label-color);
 	border-bottom-color: var(--app-header-link-current-border-color);
-	font-weight: var(--app-header-link-current-weight);
+	font-weight: var(--app-header-link-current-font-weight);
 }
 ```
 
@@ -226,8 +226,8 @@ dashboard filled 36 of them with a brand-red token and the page read as an alarm
 	border: 1px solid transparent;
 	border-radius: var(--app-radius-md);
 	font-family: inherit;
-	font-size: var(--app-text-body-sm-size);
-	font-weight: var(--app-btn-weight);
+	font-size: var(--app-text-body-sm-font-size);
+	font-weight: var(--app-btn-font-weight);
 	line-height: 1;
 	cursor: pointer;
 	transition:
@@ -248,7 +248,7 @@ dashboard filled 36 of them with a brand-red token and the page read as an alarm
 	/* Dark makes all three button surfaces the same gray, so these two carry the
 	 * hierarchy there and are inert in light. */
 	border-color: var(--app-btn-primary-border-color);
-	font-weight: var(--app-btn-primary-weight);
+	font-weight: var(--app-btn-primary-font-weight);
 }
 
 .app-btn--secondary {
@@ -308,7 +308,7 @@ dashboard filled 36 of them with a brand-red token and the page read as an alarm
 	min-height: 28px;
 	padding: 4px var(--app-space-3);
 	border-radius: var(--app-radius-sm);
-	font-size: var(--app-text-caption-size);
+	font-size: var(--app-text-caption-font-size);
 	background-color: var(--app-chip-container-color);
 	color: var(--app-chip-label-color);
 }
@@ -352,8 +352,8 @@ dashboard filled 36 of them with a brand-red token and the page read as an alarm
 	padding: 2px var(--app-space-2);
 	border: 1px solid currentColor;
 	border-radius: var(--app-radius-full);
-	font-size: var(--app-text-caption-size);
-	font-weight: var(--app-badge-weight);
+	font-size: var(--app-text-caption-font-size);
+	font-weight: var(--app-badge-font-weight);
 	white-space: nowrap;
 }
 
@@ -392,8 +392,8 @@ dashboard filled 36 of them with a brand-red token and the page read as an alarm
 .app-table {
 	width: 100%;
 	border-collapse: collapse;
-	font-size: var(--app-text-body-sm-size);
-	line-height: var(--app-text-body-sm-leading);
+	font-size: var(--app-text-body-sm-font-size);
+	line-height: var(--app-text-body-sm-line-height);
 }
 
 .app-table caption {
@@ -417,8 +417,8 @@ dashboard filled 36 of them with a brand-red token and the page read as an alarm
 .app-table thead th {
 	background-color: var(--app-table-head-container-color);
 	color: var(--app-table-head-label-color);
-	font-size: var(--app-text-caption-size);
-	font-weight: var(--app-table-head-weight);
+	font-size: var(--app-text-caption-font-size);
+	font-weight: var(--app-table-head-font-weight);
 	text-transform: uppercase;
 	letter-spacing: 0.04em;
 }
@@ -484,14 +484,14 @@ dashboard filled 36 of them with a brand-red token and the page read as an alarm
 
 .app-field__label {
 	color: var(--app-field-label-color);
-	font-weight: var(--app-field-label-weight);
+	font-weight: var(--app-field-label-font-weight);
 }
 
 .app-field__input {
 	min-height: 40px;
 	padding-inline: var(--app-space-3);
 	font-family: inherit;
-	font-size: var(--app-text-body-sm-size);
+	font-size: var(--app-text-body-sm-font-size);
 	color: var(--app-field-input-label-color);
 	background-color: var(--app-field-input-container-color);
 	border: 1px solid var(--app-field-input-border-color);

@@ -129,15 +129,16 @@
 	display: inline-flex; align-items: center; justify-content: center; gap: var(--app-space-2);
 	min-height: 40px; padding-inline: var(--app-space-4);
 	border: 1px solid transparent; border-radius: var(--app-radius-md);
-	font-family: inherit; font-size: var(--app-text-body-sm-size);
-	font-weight: var(--app-btn-weight); line-height: 1; cursor: pointer;
+	font-family: inherit; font-size: var(--app-text-body-sm-font-size);
+	font-weight: var(--app-btn-font-weight); line-height: 1; cursor: pointer;
 	transition: background-color var(--app-duration-fast) var(--app-ease-standard),
 	            border-color var(--app-duration-fast) var(--app-ease-standard);
 }
-/* The three -border and -weight tokens are inert in light and carry the
-   hierarchy in dark, where all three button surfaces are the same gray. One
-   rule each: the mode lives in the token, not in a duplicated block. */
-.app-btn--primary { background-color: var(--app-btn-primary-container-color); color: var(--app-btn-primary-label-color); border-color: var(--app-btn-primary-border-color); font-weight: var(--app-btn-primary-weight); }
+/* The primary button's -border-color and -font-weight tokens are inert in
+   light and carry the hierarchy in dark, where all three button surfaces are
+   the same gray. One rule each: the mode lives in the token, not in a
+   duplicated block. */
+.app-btn--primary { background-color: var(--app-btn-primary-container-color); color: var(--app-btn-primary-label-color); border-color: var(--app-btn-primary-border-color); font-weight: var(--app-btn-primary-font-weight); }
 .app-btn--secondary { background-color: var(--app-btn-secondary-container-color); color: var(--app-btn-secondary-label-color); border-color: var(--app-btn-secondary-border-color); }
 .app-btn--tertiary { background-color: transparent; color: var(--app-btn-tertiary-label-color); }
 
@@ -151,17 +152,17 @@
 	display: inline-flex; align-items: center; gap: var(--app-space-1);
 	padding: 2px var(--app-space-2);
 	border: 1px solid currentColor; border-radius: var(--app-radius-full);
-	font-size: var(--app-text-caption-size); font-weight: var(--app-badge-weight); white-space: nowrap;
+	font-size: var(--app-text-caption-font-size); font-weight: var(--app-badge-font-weight); white-space: nowrap;
 }
 .app-badge--good { color: var(--app-status-good-color); }
 .app-badge--warning { color: var(--app-status-warning-color); }
 .app-badge--critical { color: var(--app-status-critical-color); }
 
-.app-table { width: 100%; border-collapse: collapse; font-size: var(--app-text-body-sm-size); line-height: var(--app-text-body-sm-leading); }
+.app-table { width: 100%; border-collapse: collapse; font-size: var(--app-text-body-sm-font-size); line-height: var(--app-text-body-sm-line-height); }
 .app-table th, .app-table td { padding: var(--app-space-3) var(--app-space-5); text-align: start; border-bottom: 1px solid var(--app-table-border-color); }
 .app-table thead th {
 	background-color: var(--app-table-head-container-color); color: var(--app-table-head-label-color);
-	font-size: var(--app-text-caption-size); font-weight: var(--app-table-head-weight);
+	font-size: var(--app-text-caption-font-size); font-weight: var(--app-table-head-font-weight);
 	text-transform: uppercase; letter-spacing: .04em;
 }
 .app-table tbody tr:last-child td { border-bottom: 0; }
@@ -175,7 +176,7 @@
 .chart__bar-2 { fill: var(--app-chart-2); }
 .chart__value { fill: var(--app-chart-ink-color); font-size: 11px; font-variant-numeric: tabular-nums; }
 .legend { display: flex; gap: var(--app-space-4); list-style: none; padding: 0; margin: var(--app-space-3) 0 0; }
-.legend li { display: flex; align-items: center; gap: var(--app-space-2); font-size: var(--app-text-caption-size); color: var(--app-chart-legend-label-color); }
+.legend li { display: flex; align-items: center; gap: var(--app-space-2); font-size: var(--app-text-caption-font-size); color: var(--app-chart-legend-label-color); }
 .legend span { inline-size: 10px; block-size: 10px; border-radius: 2px; }
 </style>
 </head>
